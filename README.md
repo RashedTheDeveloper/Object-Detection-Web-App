@@ -1,2 +1,2 @@
-# Object Detection Web App Core
-Built in Google Colab using TensorFlow Hub.
+# Object Detection Web App
+Core logic for real-time object detection using TensorFlow Hub and browser camera integration.
